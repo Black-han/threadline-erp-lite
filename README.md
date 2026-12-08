@@ -3,7 +3,7 @@
 A simplified, open-source ERP demo for **apparel & footwear supply chains** — built with
 Vue 3.5 + TypeScript + Vite.
 
-Live demo: *(add your deployment URL here after deploying — e.g. Vercel / Netlify / GitHub Pages)*
+Live demo: https://black-han.github.io/threadline-erp-lite/
 
 > **Why this exists:** real clothing and footwear ERPs are hard to show in public — the
 > production systems are private, and the product model is genuinely different from a generic
